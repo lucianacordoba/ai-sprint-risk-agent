@@ -1,0 +1,224 @@
+ticket_id,type,cycle,story_points,multi_area,dev_days,testing_days,rejections,staging_days
+TCK-1338,Bug,Quick Actions Shortcuts,2,False,1.6,0.2,0,0.13
+TCK-1161,feature,Timeline & Activity Feed,8,False,5.66,15.84,3,0.57
+TCK-1249,Bug,Quick Actions Shortcuts,1,False,1.4,1.53,0,0.4
+TCK-1193,Bug,Billing Summary View,3,False,1.57,1.13,0,0.47
+TCK-1293,Bug,Search & Filtering,1,False,1.27,1.34,2,0.28
+TCK-1325,Bug,Quick Actions Shortcuts,2,False,0.74,1.69,0,0.38
+TCK-1197,Bug,Search & Filtering,2,False,1.82,1.65,0,1.19
+TCK-1113,Feature,Document Upload,8,False,4.83,7.72,1,0.59
+TCK-1169,Feature,Document Upload,2,False,0.4,3.48,1,0.17
+TCK-1221,Bug,Profile Fields Redesign,2,False,0.97,1.18,0,0.68
+TCK-1217,Bug,Account Recovery Flow,3,False,0.75,0.2,0,0.16
+TCK-1102,Feature,Billing Summary View,3,False,3.54,6.45,2,0.26
+TCK-1300,Bug,Search & Filtering,3,False,0.3,1.22,0,0.14
+TCK-1095,Feature,Two-Factor Authentication,5,False,3.34,4.3,0,0.22
+TCK-1244,Bug,Billing Summary View,1,False,0.2,1.5,0,0.36
+TCK-1059,Feature,Account Recovery Flow,8,False,4.68,7.68,1,0.92
+TCK-1332,Bug,Search & Filtering,1,False,1.47,0.33,0,0.77
+TCK-1064,Feature,Search & Filtering,2,False,3.86,1.13,0,0.46
+TCK-1354,Bug,Quick Actions Shortcuts,1,False,1.72,1.02,1,0.1
+TCK-1252,Bug,Task Dashboard,2,False,0.2,0.65,1,0.1
+TCK-1271,Bug,Quick Actions Shortcuts,1,False,2.51,1.44,1,1.13
+TCK-1323,Bug,Quick Actions Shortcuts,2,False,1.32,0.27,1,0.56
+TCK-1359,Bug,Profile Fields Redesign,3,True,1.37,1.0,0,0.59
+TCK-1269,Bug,Timeline & Activity Feed,1,False,2.16,0.64,1,
+TCK-1022,Feature,Document Upload,5,False,1.24,5.04,0,0.83
+TCK-1098,Feature,Profile Fields Redesign,5,True,3.43,5.71,0,0.57
+TCK-1007,Feature,Two-Factor Authentication,2,False,0.4,1.09,0,0.82
+TCK-1040,Feature,Timeline & Activity Feed,2,False,1.02,1.38,0,0.91
+TCK-1114,Feature,Task Dashboard,5,False,2.66,5.21,0,4.55
+TCK-1185,Feature,Account Recovery Flow,13,True,6.59,12.81,1,0.41
+TCK-1215,Bug,Quick Actions Shortcuts,2,True,0.83,0.2,1,0.28
+TCK-1312,Bug,Task Dashboard,3,True,1.05,0.91,0,0.56
+TCK-1005,Feature,Profile Fields Redesign,3,False,1.59,1.83,0,3.29
+TCK-1026,Feature,Timeline & Activity Feed,3,False,2.49,3.57,1,4.15
+TCK-1032,Feature,Two-Factor Authentication,3,False,3.7,1.27,0,0.97
+TCK-1073,Feature,Document Upload,3,False,2.2,1.66,0,0.8
+TCK-1235,Bug,Search & Filtering,2,True,0.51,0.44,1,0.1
+TCK-1001,Feature,Task Dashboard,5,False,2.74,5.07,0,0.26
+TCK-1306,Bug,Two-Factor Authentication,2,False,0.2,0.27,0,0.22
+TCK-1199,Bug,Account Recovery Flow,1,False,0.4,2.5,0,0.29
+TCK-1267,Bug,Quick Actions Shortcuts,2,False,1.03,1.55,0,0.48
+TCK-1226,Bug,Quick Actions Shortcuts,1,False,0.2,1.47,0,0.66
+TCK-1366,Bug,Billing Summary View,2,False,0.49,0.66,0,0.69
+TCK-1211,Bug,Two-Factor Authentication,1,False,0.91,1.04,0,0.38
+TCK-1326,Bug,Search & Filtering,1,False,0.48,0.2,0,0.19
+TCK-1309,Bug,Billing Summary View,1,False,0.42,2.18,0,0.13
+TCK-1036,Feature,Timeline & Activity Feed,3,False,2.12,7.45,2,0.37
+TCK-1172,Feature,Quick Actions Shortcuts,2,False,1.53,1.56,0,0.64
+TCK-1051,Feature,Document Upload,13,True,9.71,6.74,0,0.42
+TCK-1043,Feature,Search & Filtering,3,False,2.51,1.24,0,0.67
+TCK-1223,Bug,Timeline & Activity Feed,1,False,0.79,1.05,1,0.34
+TCK-1324,Bug,Quick Actions Shortcuts,1,False,0.2,1.48,0,0.19
+TCK-1083,Feature,Account Recovery Flow,8,False,4.78,2.27,0,0.13
+TCK-1265,Bug,Document Upload,1,True,1.21,1.09,0,0.4
+TCK-1045,Feature,Two-Factor Authentication,3,False,1.86,1.53,0,0.88
+TCK-1018,Feature,Two-Factor Authentication,2,False,1.61,1.56,0,0.54
+TCK-1291,Bug,Profile Fields Redesign,3,False,0.85,0.6,0,0.89
+TCK-1116,Feature,Account Recovery Flow,2,False,1.23,1.92,0,3.27
+TCK-1054,Feature,Search & Filtering,13,False,8.12,19.19,2,0.56
+TCK-1304,Bug,Search & Filtering,1,False,1.24,0.2,0,0.93
+TCK-1099,Feature,Timeline & Activity Feed,2,False,1.04,3.3,1,0.28
+TCK-1283,Bug,Two-Factor Authentication,2,False,0.2,1.28,0,0.25
+TCK-1112,Feature,Two-Factor Authentication,2,False,1.64,5.02,2,0.98
+TCK-1254,Bug,Search & Filtering,1,False,1.53,0.62,0,0.1
+TCK-1104,Feature,Two-Factor Authentication,1,False,0.4,0.3,0,3.89
+TCK-1149,Feature,Quick Actions Shortcuts,8,False,3.55,3.14,0,0.11
+TCK-1357,Bug,Document Upload,2,False,1.47,2.27,0,0.57
+TCK-1110,Feature,Document Upload,3,False,0.4,4.34,1,0.63
+TCK-1131,Feature,Task Dashboard,5,False,2.96,9.67,1,0.47
+TCK-1076,feature,Task Dashboard,13,False,9.04,12.34,1,0.18
+TCK-1106,Feature,Profile Fields Redesign,5,False,2.03,14.4,2,0.88
+TCK-1187,Bug,Profile Fields Redesign,3,False,1.58,2.01,0,0.64
+TCK-1368,Bug,Profile Fields Redesign,3,False,1.15,2.13,0,0.49
+TCK-1313,Bug,Timeline & Activity Feed,1,False,0.75,0.3,0,0.1
+TCK-1141,Feature,Quick Actions Shortcuts,5,False,1.8,10.0,1,0.26
+TCK-1205,Bug,Search & Filtering,1,False,0.77,2.2,0,0.97
+TCK-1337,bug,Task Dashboard,2,True,1.05,0.2,0,0.1
+TCK-1298,Bug,Two-Factor Authentication,1,False,0.86,1.35,0,1.4
+TCK-1360,Bug,Document Upload,1,False,0.67,1.63,0,0.27
+TCK-1056,Feature,Account Recovery Flow,2,False,0.58,1.04,0,4.29
+TCK-1029,Feature,Document Upload,3,False,3.26,6.86,2,0.75
+TCK-1321,Bug,Account Recovery Flow,1,False,0.94,1.74,0,0.19
+TCK-1282,Bug,Account Recovery Flow,2,False,1.05,1.46,0,0.1
+TCK-1258,Bug,Account Recovery Flow,1,False,1.03,0.7,0,0.58
+TCK-1234,Bug,Billing Summary View,2,False,1.22,1.89,1,1.02
+TCK-1262,Bug,Profile Fields Redesign,1,False,-0.5,0.2,0,0.64
+TCK-1124,Feature,Search & Filtering,13,False,7.24,12.14,1,2.17
+TCK-1295,Bug,Billing Summary View,1,False,0.6,1.37,0,0.38
+TCK-1224,Bug,Quick Actions Shortcuts,1,False,0.46,0.94,0,0.62
+TCK-1093,Feature,Document Upload,5,False,2.03,10.07,1,0.3
+TCK-1317,Bug,Search & Filtering,1,True,1.4,1.78,0,0.82
+TCK-1370,Bug,Search & Filtering,2,False,0.91,1.92,0,0.27
+TCK-1296,Bug,Quick Actions Shortcuts,1,True,0.93,0.98,0,0.51
+TCK-1196,Bug,Two-Factor Authentication,2,False,0.34,0.74,0,0.59
+TCK-1050,Feature,Search & Filtering,13,False,9.26,6.39,0,1.97
+TCK-1189,Bug,Billing Summary View,1,True,1.32,1.05,0,0.46
+TCK-1191,Bug,Quick Actions Shortcuts,1,False,1.69,1.55,0,0.1
+TCK-1348,Bug,Timeline & Activity Feed,1,False,0.73,2.03,0,0.49
+TCK-1009,Feature,Profile Fields Redesign,3,False,1.33,1.84,0,0.73
+TCK-1023,Feature,Profile Fields Redesign,5,False,1.24,9.29,1,0.39
+TCK-1285,Bug,Timeline & Activity Feed,2,False,1.24,1.36,3,0.68
+TCK-1237,Bug,Account Recovery Flow,1,False,0.23,0.99,0,0.57
+TCK-1119,Feature,Two-Factor Authentication,5,False,3.02,4.54,0,0.9
+TCK-1090,Feature,Document Upload,3,False,1.32,1.02,0,0.64
+TCK-1119,Feature,Two-Factor Authentication,5,False,3.02,4.54,0,0.9
+TCK-1019,Feature,Search & Filtering,1,False,1.02,0.53,0,0.95
+TCK-1170,Feature,Two-Factor Authentication,5,False,2.36,-1.0,2,0.96
+TCK-1166,Feature,Timeline & Activity Feed,3,False,2.65,2.28,0,0.57
+TCK-1260,Bug,Search & Filtering,1,False,1.03,1.08,0,0.78
+TCK-1184,Feature,Two-Factor Authentication,3,False,1.6,4.15,1,0.82
+TCK-1340,Bug,Document Upload,1,False,0.57,1.45,0,0.73
+TCK-1344,Bug,Document Upload,1,True,1.86,2.37,0,0.18
+TCK-1010,Feature,Timeline & Activity Feed,3,False,2.33,2.22,0,0.76
+TCK-1315,Bug,Profile Fields Redesign,2,False,0.2,0.54,1,0.1
+TCK-1246,Bug,Search & Filtering,2,False,0.74,1.08,0,0.1
+TCK-1232,Bug,Document Upload,1,False,0.68,0.36,0,
+TCK-1307,Bug,Task Dashboard,1,False,0.59,0.2,1,0.84
+TCK-1107,Feature,Billing Summary View,8,False,4.69,3.59,0,3.22
+TCK-1212,Bug,Task Dashboard,2,False,2.46,1.55,1,0.78
+TCK-1200,Bug,Profile Fields Redesign,2,False,1.77,0.34,2,0.48
+TCK-1012,Feature,Two-Factor Authentication,5,False,3.74,5.56,0,0.62
+TCK-1342,Bug,Two-Factor Authentication,3,True,0.9,0.49,0,0.9
+TCK-1329,Bug,Account Recovery Flow,2,False,1.71,0.97,2,0.52
+TCK-1336,Bug,Document Upload,1,True,1.52,1.15,0,0.44
+TCK-1039,Feature,Profile Fields Redesign,5,False,4.73,9.83,1,4.15
+TCK-1063,Feature,Profile Fields Redesign,1,False,0.4,0.73,0,0.51
+TCK-1070,Feature,Task Dashboard,8,False,3.82,19.48,4,0.58
+TCK-1277,Bug,Quick Actions Shortcuts,3,False,1.19,0.77,0,1.07
+TCK-1345,Bug,Quick Actions Shortcuts,1,False,0.72,1.91,0,0.8
+TCK-1209,Bug,Document Upload,2,True,0.72,2.04,0,0.3
+TCK-1203,Bug,Timeline & Activity Feed,3,False,2.46,1.26,0,0.11
+TCK-1302,Bug,Search & Filtering,2,False,1.13,1.77,0,0.66
+TCK-1365,Bug,Quick Actions Shortcuts,1,False,0.78,1.02,1,0.1
+TCK-1121,Feature,Quick Actions Shortcuts,2,False,1.41,1.86,0,0.94
+TCK-1352,bug,Account Recovery Flow,1,False,1.92,0.89,0,1.73
+TCK-1194,Bug,Document Upload,2,False,1.01,1.48,0,0.39
+TCK-1280,Bug,Timeline & Activity Feed,3,False,0.23,1.63,0,0.58
+TCK-1055,Feature,Account Recovery Flow,8,False,6.77,3.82,0,0.63
+TCK-1219,Bug,Two-Factor Authentication,2,False,2.21,1.27,0,0.36
+TCK-1220,Bug,Document Upload,2,False,0.38,1.61,1,1.05
+TCK-1350,bug,Profile Fields Redesign,2,False,1.65,0.57,0,0.61
+TCK-1068,Feature,Billing Summary View,8,False,4.98,3.36,0,0.74
+TCK-1264,Bug,Search & Filtering,1,False,1.26,0.76,2,0.85
+TCK-1362,Bug,Search & Filtering,2,False,2.47,0.46,0,
+TCK-1091,Feature,Billing Summary View,1,False,-0.5,0.36,0,0.47
+TCK-1163,Feature,Billing Summary View,5,False,2.51,4.53,0,0.71
+TCK-1294,Bug,Billing Summary View,2,False,0.9,1.06,0,0.57
+TCK-1356,Bug,Search & Filtering,3,False,0.2,1.32,1,0.39
+TCK-1145,Feature,Billing Summary View,5,True,3.49,14.58,2,0.93
+TCK-1228,Bug,Profile Fields Redesign,1,False,0.3,1.51,1,1.02
+TCK-1202,Bug,Profile Fields Redesign,2,False,1.22,2.38,0,0.14
+TCK-1346,Bug,Quick Actions Shortcuts,2,False,1.0,0.82,0,1.14
+TCK-1016,Feature,Document Upload,5,False,3.23,4.45,0,0.9
+TCK-1071,Feature,Quick Actions Shortcuts,2,False,0.4,0.44,0,0.12
+TCK-1207,Bug,Timeline & Activity Feed,2,False,0.2,1.01,0,0.61
+TCK-1084,Feature,Profile Fields Redesign,5,False,1.52,8.73,1,0.92
+TCK-1319,Bug,Timeline & Activity Feed,1,True,1.25,1.62,0,0.38
+TCK-1087,Feature,Timeline & Activity Feed,3,True,1.9,6.19,2,0.65
+TCK-1034,Feature,Document Upload,5,True,2.91,9.69,1,0.49
+TCK-1079,Feature,Two-Factor Authentication,3,False,0.93,1.62,0,0.69
+TCK-1033,Feature,Document Upload,2,False,1.4,1.05,0,
+TCK-1177,Feature,Timeline & Activity Feed,5,False,2.52,19.9,3,
+TCK-1218,Bug,Billing Summary View,3,False,0.97,1.7,1,0.83
+TCK-1169,Feature,Document Upload,2,False,0.4,3.48,1,0.17
+TCK-1035,feature,Account Recovery Flow,5,False,3.56,5.12,0,3.36
+TCK-1151,Feature,Profile Fields Redesign,3,True,0.4,1.46,0,0.63
+TCK-1355,Bug,Profile Fields Redesign,3,True,0.23,0.58,1,0.74
+TCK-1277,Bug,Quick Actions Shortcuts,3,False,1.19,0.77,0,1.07
+TCK-1140,Feature,Billing Summary View,8,False,4.69,7.91,1,0.42
+TCK-1130,Feature,Quick Actions Shortcuts,3,False,2.87,2.06,0,0.25
+TCK-1247,Bug,Task Dashboard,1,False,1.23,0.26,2,0.27
+TCK-1239,Bug,Account Recovery Flow,1,False,1.18,1.43,0,0.1
+TCK-1003,Feature,Task Dashboard,3,False,1.94,4.08,1,0.5
+TCK-1363,Bug,Two-Factor Authentication,1,False,0.4,1.75,0,0.85
+TCK-1242,Bug,Two-Factor Authentication,2,False,0.9,1.69,0,0.48
+TCK-1318,Bug,Profile Fields Redesign,1,False,1.59,2.02,0,0.77
+TCK-1299,Bug,Search & Filtering,3,False,0.29,0.49,0,0.34
+TCK-1327,Bug,Account Recovery Flow,1,True,1.53,0.93,0,0.79
+TCK-1014,Feature,Two-Factor Authentication,1,False,0.4,1.14,0,0.15
+TCK-1256,Bug,Quick Actions Shortcuts,2,False,0.85,1.6,0,0.24
+TCK-1080,Feature,Account Recovery Flow,3,False,2.25,1.2,0,0.94
+TCK-1047,Feature,Profile Fields Redesign,3,False,1.31,1.22,0,0.8
+TCK-1251,Bug,Profile Fields Redesign,3,True,0.27,-1.0,0,0.43
+TCK-1204,Bug,Quick Actions Shortcuts,1,False,0.86,2.29,0,0.73
+TCK-1174,Feature,Quick Actions Shortcuts,3,False,3.52,-1.0,1,0.74
+TCK-1334,Bug,Timeline & Activity Feed,3,True,1.97,1.04,0,0.4
+TCK-1279,Bug,Two-Factor Authentication,1,False,1.19,2.1,0,0.42
+TCK-1041,Feature,Quick Actions Shortcuts,3,False,2.5,3.94,1,0.79
+TCK-1188,Bug,Timeline & Activity Feed,1,False,1.03,1.09,0,0.77
+TCK-1153,Feature,Profile Fields Redesign,8,False,5.29,2.71,0,3.94
+TCK-1353,Bug,Account Recovery Flow,1,False,0.74,1.49,0,0.1
+TCK-1213,Bug,Billing Summary View,3,False,1.15,1.0,1,0.22
+TCK-1303,Bug,Profile Fields Redesign,1,False,1.0,1.18,0,0.38
+TCK-1134,Feature,Search & Filtering,3,False,2.01,1.11,0,0.18
+TCK-1127,Feature,Profile Fields Redesign,5,True,3.44,6.23,0,0.22
+TCK-1261,Bug,Timeline & Activity Feed,2,True,1.08,0.54,0,0.23
+TCK-1273,Bug,Timeline & Activity Feed,3,False,0.2,2.73,1,0.11
+TCK-1237,Bug,Account Recovery Flow,1,False,0.23,0.99,0,0.57
+TCK-1371,Bug,Task Dashboard,2,True,1.18,1.46,0,0.55
+TCK-1066,Feature,Task Dashboard,2,True,1.1,6.34,2,0.38
+TCK-1143,Feature,Profile Fields Redesign,8,False,3.53,3.73,0,0.93
+TCK-1236,Bug,Two-Factor Authentication,1,False,0.8,0.6,0,0.74
+TCK-1253,Bug,Task Dashboard,2,True,1.6,1.61,0,0.28
+TCK-1061,Feature,Document Upload,5,False,3.23,4.77,0,0.77
+TCK-1240,Bug,Quick Actions Shortcuts,2,True,0.65,1.33,0,0.49
+TCK-1230,Bug,Two-Factor Authentication,1,False,0.82,1.95,0,0.6
+TCK-1082,Feature,Profile Fields Redesign,2,False,1.22,1.45,0,0.71
+TCK-1287,Bug,Billing Summary View,3,False,1.06,1.52,0,0.16
+TCK-1310,Bug,Document Upload,2,False,1.04,0.2,0,
+TCK-1181,Feature,Search & Filtering,5,False,1.89,4.29,0,0.91
+TCK-1206,Bug,Quick Actions Shortcuts,2,False,1.78,0.55,0,0.6
+TCK-1042,Feature,Profile Fields Redesign,2,False,1.35,2.97,1,0.12
+TCK-1160,Feature,Billing Summary View,13,True,7.68,12.96,1,0.74
+TCK-1137,Feature,Quick Actions Shortcuts,5,False,2.68,9.46,1,4.5
+TCK-1289,Bug,Search & Filtering,2,False,0.57,0.52,0,
+TCK-1148,Feature,Two-Factor Authentication,13,False,8.7,12.77,1,
+TCK-1025,feature,Search & Filtering,3,False,2.24,1.76,0,3.72
+TCK-1320,Bug,Two-Factor Authentication,1,False,0.2,1.7,1,0.69
+TCK-1159,Feature,Two-Factor Authentication,3,False,0.4,1.35,0,
+TCK-1178,Feature,Quick Actions Shortcuts,13,False,9.47,6.04,0,0.8
+TCK-1156,Feature,Timeline & Activity Feed,3,False,2.55,5.91,2,0.12
+TCK-1331,Bug,Search & Filtering,1,False,0.61,0.66,0,0.52
+TCK-1275,Bug,Document Upload,2,True,1.39,1.16,0,0.61

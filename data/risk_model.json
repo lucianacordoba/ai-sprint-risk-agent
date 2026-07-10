@@ -1,0 +1,26 @@
+{
+  "base_testing_days_per_sp": 0.5,
+  "sp_5_multiplier": 1.9,
+  "sp_8_multiplier": 0.85,
+  "sweet_spot_pct_slower_than_8sp": 16.1,
+  "compound_delay_formula": "testing_days \u2248 base_testing_days \u00d7 (1 + k \u00d7 rejections)",
+  "compound_k": 0.75,
+  "marginal_days_per_rejection_at_avg_base": 3.44,
+  "multi_area_rejection_uplift_pct": 59.4,
+  "bug_to_feature_ratio": 1.31,
+  "staging_bottleneck_p90_days": 3.28,
+  "risk_thresholds": {
+    "low": "rejections == 0",
+    "medium": "rejections in [1,2] and story_points < 5",
+    "high": "story_points >= 5 or rejections >= 2",
+    "critical": "story_points >= 8 or rejections >= 3 or (multi_area and story_points >= 5)"
+  },
+  "avg_testing_days_by_sp": {
+    "1": 0.61,
+    "2": 2.22,
+    "3": 2.9,
+    "5": 7.86,
+    "8": 6.77,
+    "13": 11.26
+  }
+}

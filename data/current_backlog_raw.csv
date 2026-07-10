@@ -1,0 +1,27 @@
+ticket_id,title,cycle,story_points,multi_area,acceptance_criteria_defined,status
+TCK-5002,Replace bottom tab bar with new IA,Global Navigation Overhaul,3,False,True,In Development
+TCK-5004,Add collapsible side drawer menu,Global Navigation Overhaul,2,True,True,In Development
+TCK-5007,Migrate role-based section visibility,Global Navigation Overhaul,8,True,True,In Development
+TCK-5009,Standardize card padding app-wide,Global Navigation Overhaul,8,True,True,In Development
+TCK-5010,Split combined settings screen in two,Global Navigation Overhaul,8,True,True,In Development
+TCK-5013,Add breadcrumb trail to nested views,Global Navigation Overhaul,2,True,True,In Development
+TCK-5014,Rework empty states for list screens,Global Navigation Overhaul,5,False,True,In Development
+TCK-5015,Add swipe-to-dismiss on notifications,Global Navigation Overhaul,2,True,True,In Development
+TCK-5017,Update deep-link routing for new nav,Global Navigation Overhaul,2,True,True,In Development
+TCK-5020,Add section reordering (drag & drop),Global Navigation Overhaul,5,False,True,In Development
+TCK-5021,Persist last visited tab across sessions,Global Navigation Overhaul,5,True,True,In Development
+TCK-5023,Add badge counters to nav icons,Global Navigation Overhaul,8,False,True,In Development
+TCK-5026,Rework search entry point placement,Global Navigation Overhaul,5,True,False,In Development
+TCK-5028,Add contextual quick actions menu,Global Navigation Overhaul,5,True,False,In Development
+TCK-5031,Migrate legacy screen to new shell,Global Navigation Overhaul,3,True,True,In Development
+TCK-5033,Add animated transitions between tabs,Global Navigation Overhaul,3,True,True,In Development
+TCK-5036,Update accessibility labels for nav,Global Navigation Overhaul,5,False,True,In Development
+TCK-5038,Add tablet/split-view layout support,Global Navigation Overhaul,3,False,True,In Development
+TCK-5041,Rework onboarding tour for new nav,Global Navigation Overhaul,3,True,True,In Development
+TCK-5044,Add offline-state banner in shell,Global Navigation Overhaul,3,True,True,In Development
+TCK-5045,Update analytics events for new nav,Global Navigation Overhaul,5,False,True,In Development
+TCK-5048,Add feature flag rollout controls,Global Navigation Overhaul,3,True,True,In Development
+TCK-5051,Rework error boundary for shell crashes,Global Navigation Overhaul,3,True,True,In Development
+TCK-5052,Add localization for new nav labels,Global Navigation Overhaul,3,True,True,In Development
+TCK-5054,Update push-notification deep links,Global Navigation Overhaul,3,True,True,In Development
+TCK-5055,Add dark-mode support for new shell,Global Navigation Overhaul,5,True,True,In Development
